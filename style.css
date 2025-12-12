@@ -1,0 +1,42 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(255, 171, 141);
+}
+.nav{
+    background-color: rgb(252, 212, 164);
+}
+img{
+    height: 50px;
+    margin: 15px;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    
+}
+ul li{
+    display: inline;
+    margin-top: 30px;
+    cursor: pointer;
+}
+ul li:hover{
+    color: blueviolet;
+}
+.hero{
+    background-image: url(images/hero.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 800px;
+}
+h1{
+    text-align: center;
+    color: #fff;
+}
+p{
+    color: #fff;
+    text-align: center;
+}
